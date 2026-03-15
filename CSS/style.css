@@ -1,0 +1,79 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background-color:#e9e0cc;
+    scroll-behavior:smooth;
+}
+
+/* Section spacing (important for fixed navbar) */
+section{
+    padding:80px 40px;
+    text-align:center;
+}   
+
+/* Headings */
+h1{
+    color:#444;
+}
+
+h2{
+    color:#333;
+}
+/* nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#ffd54f;
+} */
+
+/* Navbar improvements */
+.navbar{
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navbar-brand{
+    font-weight:bold;
+}
+
+/* Tables */
+table{
+    margin:auto;
+    border-collapse:collapse;
+    width:80%;
+}
+
+th, td{
+    border:1px solid #333;
+    padding:10px;
+}
+
+th{
+    background-color:#f4c542;
+}
+
+tr:nth-child(even){
+    background-color:#f9f9f9;
+}
+
+/* Images */
+img{
+    border-radius:8px;
+}
+
+/* Ingredient image hover effect */
+.table img:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+/* Footer */
+footer{
+    background-color:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
